@@ -442,6 +442,4802 @@
           ]
         }
       ]
+    },
+    {
+      "id": "6_week_cluster_myo_rep_hybrid_strength_s",
+      "name": "6-Week Cluster + Myo-Rep Hybrid - Strength & Size",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Cluster: e.g., 5 reps \u2192 20-30 sec rest \u2192 5 reps \u2192 repeat until clusters complete. Use heavier than straight sets. Myo-Reps: Activation set to near failure (12-15), rest 3-5 deep breaths, then 4-6 reps, repeat mini-sets until you can\u2019t hit 4 anymore.",
+      "days": [
+        {
+          "name": "Chest + Triceps (Cluster Focus)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Bench Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Smith Press",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets @ 80-85%"
+            },
+            {
+              "name": "High-to-Low Cable Fly",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 12-15 activation + 3-5 breaths + 4-6 reps \u00d7 3-5 mini-sets"
+            },
+            {
+              "name": "Decline Machine Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Weighted Dips",
+              "sets": 3,
+              "reps": "5-7",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets"
+            },
+            {
+              "name": "Single-Arm Overhead Cable Extension",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 12 activation + 4-6 mini \u00d7 4"
+            },
+            {
+              "name": "Tricep Pushdown",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": "pump"
+            }
+          ]
+        },
+        {
+          "name": "Back + Biceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Wide-Grip Lat Pulldown",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 12-15 + mini-sets"
+            },
+            {
+              "name": "Smith/Barbell Rows",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets @ 80-85%"
+            },
+            {
+              "name": "Chest-Supported Row",
+              "sets": 4,
+              "reps": "8-10/side",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seal Row (DB or barbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Preacher EZ Curl",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets"
+            },
+            {
+              "name": "Spider Curl",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 10-12 + mini-sets"
+            },
+            {
+              "name": "Reverse EZ Curl",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "High-Bar Squat or Hack Squat",
+              "sets": 4,
+              "reps": "5-7",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets @ 80-85%"
+            },
+            {
+              "name": "Leg Press (feet mid-platform)",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Romanian Deadlift (DB)",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 12-15 + mini-sets"
+            },
+            {
+              "name": "Quad Pushback or Hack Squat",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lying Leg Curl",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps: 12 + mini-sets"
+            },
+            {
+              "name": "Quad Extensions",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets"
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 4,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Chest + Shoulders (Volume Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Smith Bench (paused)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Machine Press",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Low Cable Fly",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps:"
+            },
+            {
+              "name": "Standing Shoulder Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets"
+            },
+            {
+              "name": "Egyptian Lateral Raise (cable)",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps:"
+            },
+            {
+              "name": "Rear-Delt Destroyer Set (cable)",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Plate Front Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "JM Press (Smith)",
+              "sets": 4,
+              "reps": "5-7",
+              "rest": "",
+              "tempo": "",
+              "notes": "Cluster sets"
+            },
+            {
+              "name": "Single-Arm Cable Kickback",
+              "sets": 3,
+              "reps": "12-15/side",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "EZ Cable Curl",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline DB Skull Crusher",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps:"
+            },
+            {
+              "name": "Drag Curl (DB)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Rope Hammer Curl",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps:"
+            },
+            {
+              "name": "21s Machine EZ Bar Curl",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body Pump",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Front Squat or Leg Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "T-Bar Row or Landmine Row",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing OHP (Smith)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Walking Lunge",
+              "sets": 3,
+              "reps": "10-12/leg",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Crunch",
+              "sets": 1,
+              "reps": "myo-reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Myo-reps:"
+            },
+            {
+              "name": "Farmer Carry",
+              "sets": 3,
+              "reps": "40-50 sec",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Ab Wheel or Dragon Flag",
+              "sets": 3,
+              "reps": "max",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6_week_german_volume_training_program_cu",
+      "name": "6-Week German Volume Training Program (Cutting Focus, Phase 3)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "6-week lift program.",
+      "days": [
+        {
+          "name": "Push (Chest/Shoulders/Triceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Bench Press (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Incline Smith/Dumbbell Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Press (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Tricep Pushdown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Dips (Weighted)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Pull (Back/Biceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Bent-Over Row (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Cable Row",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Shrug",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Barbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs (Quads/Hamstrings/Glutes/Calves)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Back Squat (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Romanian Deadlift",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hamstring Curls",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Extension",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 .5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Push (Chest/Shoulders)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Barbell Bench Press (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Standing Shoulder Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lateral Raise (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Pec Deck",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes (Low to High)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Front Raise (Plate)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "EZ Bar Curl (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Spider Curls",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Close-Grip Bench Press or JM Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Tricep Extension (Cable)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Curl",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Deadlift (Barbell) (GVT)",
+              "sets": 10,
+              "reps": "10",
+              "rest": "60-90 sec rest",
+              "tempo": "",
+              "notes": "60% 1RM"
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extension",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Glute Press (Single Leg)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6_week_heavy_light_medium_program_streng",
+      "name": "6-Week Heavy-Light-Medium Program - Strength & Size Maintenance (Cut to 185)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "End: 4/11/26",
+      "days": [
+        {
+          "name": "Chest & Triceps (Heavy Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "3-1-1-0 tempo"
+            },
+            {
+              "name": "Incline Smith Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Decline Cable Fly",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Pec Deck",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Tricep Pushdown",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Arm Cable Extension",
+              "sets": 3,
+              "reps": "10-12 reps/side",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Weighted Dip Machine",
+              "sets": 3,
+              "reps": "max",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Back & Biceps (Light Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Bent Over Rows",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Wide-Grip Pulldown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Straight-Arm Pulldown",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Chest-Supported Row (Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "light"
+            },
+            {
+              "name": "Single-Arm Cable Row",
+              "sets": 3,
+              "reps": "10-12/side",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Face Pull",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (DB Light)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs & Abs (Medium Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "High Bar Squat",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "3-1-1-0"
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Romanian Deadlift",
+              "sets": 3,
+              "reps": "10-12/leg",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extension",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lying Leg Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Crunch",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Chest & Shoulders (Heavy Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Smith Machine Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "3-1-1-0"
+            },
+            {
+              "name": "Underhand Smith Machine Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Machine Shoulder Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Cable Fly",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Rear Delt Fly (Machine)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Band Pull-Apart",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms & Abs (Light Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "JM Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "EZ-Bar Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Tricep Pushdown (Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Arm Tricep Extension (Cable)",
+              "sets": 3,
+              "reps": "12-15/side",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Dips",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline DB Curl",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Preacher Curl (Machine)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body (Medium Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Leg Press (Light)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Row (Machine)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lateral Raise (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Rope Pushdown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6_week_modified_maintenance_split_cuttin",
+      "name": "6-Week Modified Maintenance Split (Cutting Focus)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Strength Lifts (6-8 reps): Use 75-80% 1RM (e.g., ~275-290 lbs for bench based on 365-lb max) to maintain strength; only increase weight by 2.5-5% if reps are easy with perfect form. Hypertrophy Accessories (8-12 reps): Use moderate weights; prioritiz",
+      "days": [
+        {
+          "name": "Chest & Shoulders",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "75-80% 1RM"
+            },
+            {
+              "name": "Smith Incline Bench Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Press (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Barbell Thrusters",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Pec Deck",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Back & Biceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Rack Pulls",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "75-80% 1RM"
+            },
+            {
+              "name": "Barbell Row (Pendlay)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Cable Row",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Straight Bar Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Spider Curls",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Farmer\u2019s Carry",
+              "sets": 3,
+              "reps": "30-40 sec",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs (Quads/Hamstrings/Glutes/Calves)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Back Squat",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "75-80% 1RM"
+            },
+            {
+              "name": "Romanian Deadlift",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extensions",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hamstring Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Sled Push & Pull (45 seconds)",
+              "sets": 3,
+              "reps": "10-12 reps",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Per leg"
+            }
+          ]
+        },
+        {
+          "name": "Push (Chest/Shoulders/Triceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "75-80% 1RM"
+            },
+            {
+              "name": "Barbell Shoulder Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Pec Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Kettlebell Swings",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Smith Machine JM Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Tricep Extension (Cable)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Clean and Press (Barbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Hack Squat",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "75-80% 1RM"
+            },
+            {
+              "name": "Barbell Row",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Sled Push",
+              "sets": 3,
+              "reps": "30-40 sec",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Sled Pull",
+              "sets": 3,
+              "reps": "30-40 sec",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6_week_phat_program_power_hypertrophy_ad",
+      "name": "6-Week PHAT Program (Power Hypertrophy Adaptive Training, Strength & Size Focus)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Power Days (3-5 reps): Use 80-90% 1RM; increase weight by 2.5-5% weekly if all reps are hit with good form. Hypertrophy Days (8-12 reps): Use 70-80% 1RM; aim for the upper rep range before adding weight.",
+      "days": [
+        {
+          "name": "Upper Power (Chest/Back/Shoulders)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Bench Press",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "80-90% 1RM"
+            },
+            {
+              "name": "Barbell Row (Pendlay)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "80-90% 1RM"
+            },
+            {
+              "name": "Overhead Press (Barbell)",
+              "sets": 3,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "80-90% 1RM"
+            },
+            {
+              "name": "Incline Smith Machine Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Lower Power (Legs)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Back Squat (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "80-90% 1RM"
+            },
+            {
+              "name": "Romanian Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "80-90% 1RM"
+            },
+            {
+              "name": "Good Morning (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extensions",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Back & Abs Hypertrophy",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Deadlift",
+              "sets": 4,
+              "reps": "8-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "70-80% 1RM"
+            },
+            {
+              "name": "Seated Cable Row (Neutral Grip)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Arm Row",
+              "sets": 3,
+              "reps": "10-12 reps",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Per arm"
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Woodchoppers",
+              "sets": 3,
+              "reps": "12-15 reps",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Per side"
+            }
+          ]
+        },
+        {
+          "name": "Chest & Shoulders Hypertrophy",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Bench Press (Barbell)",
+              "sets": 4,
+              "reps": "8-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "70-80% 1RM"
+            },
+            {
+              "name": "Incline Smith/Dumbbell Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes (Middle Height)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Shoulder Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Fly (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Upright Row (Barbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Skull crushers/JM Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Tricep Extension (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Cable)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Spider Curl (EZ Bar)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs Hypertrophy",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Front Squat (Barbell)",
+              "sets": 4,
+              "reps": "8-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "70-80% 1RM"
+            },
+            {
+              "name": "Bulgarian Split Squat (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10 reps",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "Per leg"
+            },
+            {
+              "name": "Hamstring Curl (Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Extension",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6_week_strength_size_program_fst_7_inspi",
+      "name": "6-Week Strength & Size Program (FST-7 Inspired)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Strength Lifts (3-6 reps): Maintain weights during the cut; increase by 2.5-5% only if all reps are completed with perfect form. Hypertrophy Lifts (8-12 reps): Use moderate weights; increase reps within range before adding weight. FST-7: Perform 7 se",
+      "days": [
+        {
+          "name": "Chest & Triceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Skull Crushers",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Dips - (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Back & Biceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Barbell Row (Pendlay)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Cable Row (Wide Grip)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Fly (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "T-Bar Rows (FST-7)",
+              "sets": 7,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Hammer Curls (Rope)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Straight Bar Curl (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs (Hamstring, Glute, Calf Focus)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Squat (Barbell)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Romanian Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Barbell Hip Thrust",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian Split Squat (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10 reps",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Per leg"
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extension (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hamstring Curl (Machine) (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Chest, Shoulders & Abs",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Bench Press (Smith/Barbell)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Bench Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Pec Deck Flyes (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Flyes",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Shoulder Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Press (Smith/Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Fly (FST-7)",
+              "sets": 7,
+              "reps": "8-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Concentration Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl (FTS-7)",
+              "sets": 7,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Smith Machine JM Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Dips (Machine)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Tricep Extension (Cable)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Cable) (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body (Lower Body Emphasis)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Front Squat (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Deficit Deadlift (Barbell, 1-2 inch deficit)",
+              "sets": 3,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Curl (FST-7)",
+              "sets": 7,
+              "reps": "8-10",
+              "rest": "30-45 sec rest",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new_6_week_bodybuilding_program",
+      "name": "New 6-Week Bodybuilding Program",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "6-week lift program.",
+      "days": [
+        {
+          "name": "Chest + Triceps (Incline-Heavy)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Barbell Bench",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Machine Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "High-to-Low Cable Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Cable Flyes",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "JM Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Tricep Pushdown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "EZ-Bar Skull Crushers",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 45 sec rest"
+            },
+            {
+              "name": "JM Press",
+              "sets": 3,
+              "reps": "20-25",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 45 sec rest"
+            },
+            {
+              "name": "Dips",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 45 sec rest | to failure"
+            }
+          ]
+        },
+        {
+          "name": "Back Width + Biceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Rack Pulls (just below knee)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Meadows Row (landmine)",
+              "sets": 3,
+              "reps": "8-10/side",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Straight-Arm Pulldown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Drag Curls (barbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bayesian Cable Curl (facing away)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Curls",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            },
+            {
+              "name": "EZ Bar Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            },
+            {
+              "name": "Reverse EZ Curls",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            }
+          ]
+        },
+        {
+          "name": "Legs (Quad Sweep + Hamstrings)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Hack Squat Machine or Narrow-Stance Leg Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Front-Foot-Elevated Smith Squat",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Barbell Lunges",
+              "sets": 3,
+              "reps": "10-12/leg",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lying Leg Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Leg RDL",
+              "sets": 3,
+              "reps": "10-12/leg",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 4,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Extension",
+              "sets": 3,
+              "reps": "drop set (heavy \u2192 50% \u2192 bodyweight)",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher | drop set (heavy \u2192 50% \u2192 bodyweight)"
+            },
+            {
+              "name": "Single Leg Extensions",
+              "sets": 3,
+              "reps": "15 + partials",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            },
+            {
+              "name": "Single Leg Curl",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            }
+          ]
+        },
+        {
+          "name": "Chest + Shoulders (Flat + Side Delt Focus)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Barbell Bench (paused reps)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Decline Machine Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Machine Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Barbell OHP (strict)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leaning Cable Lateral Raise",
+              "sets": 4,
+              "reps": "10-12/side",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Rear-Delt Rope Face Pulls",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Push-Ups",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher | to failure"
+            },
+            {
+              "name": "Cable Lateral Raise",
+              "sets": 3,
+              "reps": "21s (7 bottom, 7 top, 7 full)",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            },
+            {
+              "name": "Band Pull-Aparts",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            }
+          ]
+        },
+        {
+          "name": "Arms (Pure Arm Day)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Weighted Dips (forward lean)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Preacher EZ-Bar Curl (close grip)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline DB Skull Crusher",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Spider Curls (face-down on incline bench)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Arm Cable Pushdown",
+              "sets": 3,
+              "reps": "12-15/side",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Hammer Curl (rope)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Close-Grip Push-Ups",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher | to failure"
+            },
+            {
+              "name": "Concentration Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            },
+            {
+              "name": "Overhead Extension",
+              "sets": 3,
+              "reps": "20+",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher"
+            }
+          ]
+        },
+        {
+          "name": "Full-Body Pump & Burn",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Front Squat",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Wide Grip Lat Pulldown",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Romanian Deadlift (slow eccentric)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Barbell Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Chest Press",
+              "sets": 3,
+              "reps": "10-15 sec",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Crunch + Ab Roller",
+              "sets": 3,
+              "reps": "15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "20 + strip 20",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 metabolic"
+            },
+            {
+              "name": "Pull-Ups or Pulldowns",
+              "sets": 3,
+              "reps": "AMRAP",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 metabolic | to failure"
+            },
+            {
+              "name": "DB Goblet Squat",
+              "sets": 3,
+              "reps": "20 + hold",
+              "rest": "",
+              "tempo": "",
+              "notes": "Giant set finisher \u2014 metabolic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strength_hypertrophy_6_week_program",
+      "name": "Strength & Hypertrophy 6 Week Program",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Week 1-6 1. Progressive Overload: Aim to increase weight by 2.5-5% weekly if all sets/reps are completed with proper form. 2. Reps First: If weight increase is difficult, add reps within the range before increasing weight. 3. Form Over Weight: Priori",
+      "days": [
+        {
+          "name": "Anterior Upper Body Muscles",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Bench Press (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Flat Bench Press (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Decline Bench Press (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Shoulder Press (Dumbbell)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Skull Crusher (EZ Bar)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Pushdown (Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Anterior Lower Body Muscles",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Squat (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Walking Lunges (Dumbbell)",
+              "sets": 3,
+              "reps": "8-12 Reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Per leg"
+            },
+            {
+              "name": "Leg Press (Machine)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Extension (Machine)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Calf Raise (Standing)",
+              "sets": 4,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Posterior Upper Body Muscles",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Chest-Supported Row (Machine)",
+              "sets": 3,
+              "reps": "6-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Pendlay Row (Barbell)",
+              "sets": 3,
+              "reps": "4-6",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Single-Arm Dumbbell Row",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Fly (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Rear Delt Fly",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bicep Curl (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Posterior Lower Body Muscles",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Romanian Deadlift (Dumbbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hamstring Curl (Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Glute Bridge (Barbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Calf Raise (Seated)",
+              "sets": 4,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms & Abs (Optional)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Close-Grip Bench Press (Barbell)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Dumbbell Tricep Extension (Single-Arm)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Preacher Curl (EZ Bar)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Rope Hammer Curl (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Tricep Kickbacks",
+              "sets": 3,
+              "reps": "12-15 Reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Per arm"
+            },
+            {
+              "name": "Hanging Leg Raise (Toes to Bar if Advanced)",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Woodchoppers",
+              "sets": 3,
+              "reps": "12-15 Reps",
+              "rest": "",
+              "tempo": "",
+              "notes": "Per side"
+            },
+            {
+              "name": "Plank with Shoulder Taps",
+              "sets": 3,
+              "reps": "30-60 Seconds",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Full Body Workout",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Squat (Barbell)",
+              "sets": 3,
+              "reps": "4-6",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bench Press (Barbell)",
+              "sets": 3,
+              "reps": "3-5",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Press (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Deadlift (Barbell)",
+              "sets": 3,
+              "reps": "3-5",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dips (Weighted)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bicep Curl (EZ Bar)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Tricep Overhead Extension (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strength_size_preservation_6_week_progra",
+      "name": "Strength & Size Preservation 6 Week Program (Cutting Focus)",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "6-week lift program.",
+      "days": [
+        {
+          "name": "Chest & Triceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Bench Press (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "Strength"
+            },
+            {
+              "name": "Incline Smith Machine Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Chest size"
+            },
+            {
+              "name": "Dumbbell Pullover",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Chest/tricep stretch"
+            },
+            {
+              "name": "Cable Flyes (Middle Height)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Chest isolation"
+            },
+            {
+              "name": "Close-Grip Bench Press",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Tricep strength"
+            },
+            {
+              "name": "Dips (Bodyweight or Weighted)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Finisher"
+            },
+            {
+              "name": "Tricep Pushdown (Straight Bar)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Tricep pump"
+            }
+          ]
+        },
+        {
+          "name": "Back & Biceps",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "3-5",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "Strength"
+            },
+            {
+              "name": "Barbell Row (Pendlay Style)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Back thickness"
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Back width"
+            },
+            {
+              "name": "Face Pull (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Rear delts"
+            },
+            {
+              "name": "Seated Cable Row (Narrow Grip)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Mid-back"
+            },
+            {
+              "name": "Dumbbell Shrug",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Traps"
+            },
+            {
+              "name": "Cable Straight Bar Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Bicep size"
+            },
+            {
+              "name": "Barbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Bicep size"
+            }
+          ]
+        },
+        {
+          "name": "Legs (Quad & Calf Focus)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Squat (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "Strength"
+            },
+            {
+              "name": "Front Squat (Barbell)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Quad strength"
+            },
+            {
+              "name": "Walking Lunges (Barbell)",
+              "sets": 3,
+              "reps": "10-12 reps",
+              "rest": "1.5-2 min rest",
+              "tempo": "",
+              "notes": "Per leg; Quad/glute"
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Quad size"
+            },
+            {
+              "name": "Leg Extension",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Quad isolation"
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Calf size"
+            },
+            {
+              "name": "Goblet Squat (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Quad finisher"
+            }
+          ]
+        },
+        {
+          "name": "Shoulders & Abs",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Overhead Press (Barbell)",
+              "sets": 4,
+              "reps": "4-6",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "Strength"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Shoulder width"
+            },
+            {
+              "name": "Reverse Fly (Dumbbell)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Rear delts"
+            },
+            {
+              "name": "Seated Dumbbell Shoulder Press",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Shoulder size"
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Abs"
+            },
+            {
+              "name": "Cable Woodchoppers",
+              "sets": 3,
+              "reps": "12-15 reps",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Per side; Obliques"
+            },
+            {
+              "name": "Plate Front Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Front delts"
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Barbell Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Bicep strength"
+            },
+            {
+              "name": "Smith Machine JM Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Tricep strength"
+            },
+            {
+              "name": "Incline Dumbbell Curl",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Bicep size"
+            },
+            {
+              "name": "Overhead Tricep Extension (Dumbbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Tricep size"
+            },
+            {
+              "name": "Hammer Curl (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Bicep/forearm"
+            },
+            {
+              "name": "Tricep Pushdown (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Tricep definition"
+            },
+            {
+              "name": "Preacher Curl (EZ Bar)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Bicep peak"
+            }
+          ]
+        },
+        {
+          "name": "Legs (Hamstring & Glute Focus) + Unique Size-Builder",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Romanian Deadlift (Barbell)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min rest",
+              "tempo": "",
+              "notes": "Hamstring strength"
+            },
+            {
+              "name": "Good Morning (Barbell)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Hamstring/back"
+            },
+            {
+              "name": "Barbell Hip Thrust",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Glute size"
+            },
+            {
+              "name": "Bulgarian Split Squat (Smith/Dumbell)",
+              "sets": 3,
+              "reps": "8-10 reps",
+              "rest": "2 min rest",
+              "tempo": "",
+              "notes": "Per leg; Unique size"
+            },
+            {
+              "name": "Hamstring Curl (Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Hamstring isolation"
+            },
+            {
+              "name": "Seated Calf Raise",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Calf size"
+            },
+            {
+              "name": "Step-Up (Dumbbell)",
+              "sets": 3,
+              "reps": "10-12 reps",
+              "rest": "1.5 min rest",
+              "tempo": "",
+              "notes": "Per leg; Glute/quad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superset_hypertrophy_6_week_program",
+      "name": "Superset & Hypertrophy 6 Week Program",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "6-week lift program.",
+      "days": [
+        {
+          "name": "Push (Chest, Shoulders, Triceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Flat Barbell Bench Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90-120 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Incline Dumbbell Flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Smith Machine Shoulder Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Lateral Raises (Dumbbells)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Upright Row (Smith Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Skull Crusher (Smith Machine)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Chest Flyes (High)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Chest Flyes (Middle)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Overhead Rope Tricep Extension",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Tricep Pushdown (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Pull (Back, Biceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Bent Over Rows",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90-120 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Lat Pulldown (Wide Grip)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Reverse-Grip Lat Pulldown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Chest-Supported Machine Rows",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Single Arm Rows",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "EZ Bar Preacher Curls",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Hammer Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Dumbbell Concentration Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Reverse Barbell Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Machine Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Single Arm Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Legs (Quads, Hamstrings, Glutes, Calves)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Back Squat (Barbell)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90-120 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press (Wide Stance)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Leg Press (Narrow Stance, Same Machine)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Laying Hamstring Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: standing Hamstring Curls (single leg)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Extensions (Machine)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Single Leg Extension",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Calf Raises (Machine)",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Standing Calf Raises",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Abductor (Machine)",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Arms (Biceps & Triceps Specialization)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Seated Machine Curl (Strict Form)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Barbell Curl (Strict Form)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Overhead Tricep Extensions",
+              "sets": 3,
+              "reps": "10-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Close-Grip Bench Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Seated Dumbbell Curls (Same Bench)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hammer Curls (Dumbbell or Rope)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Overhead Tricep Extensions (Dumbbell or Rope)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Concentration Curls (Cable)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Cable Tricep Kickbacks",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Reverse Curls (EZ Bar)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Curls (EZ Bar)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Push (Chest, Shoulders, Triceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Incline Barbell Bench Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "90-120 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Decline Machine Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Lateral Raises (Dumbbells, Same Area)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Arnold Press (Dumbbells)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Reverse Flyes (Same Area)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Smith Machine JM Press",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Overhead Tricep Extensions (Same Area)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Chest Flyes (Low to High)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Cable Front Lateral Raises  (Same Area)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Pull (Back, Biceps)",
+          "focus": "",
+          "exercises": [
+            {
+              "name": "Deadlifts (Conventional or Romanian)",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "90-120 sec rest",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "T-Bar Rows (Wide Grip)",
+              "sets": 3,
+              "reps": "6-8",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: T-Bar Rows (Narrow Grip)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Bent-Over Rows (Barbell or Smith Maxhine)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Wide Grip Pull Ups (Same Area)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Cable Rows (Narrow Grip, Same Machine)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Reverse Flyes (Dumbbells, Same Area)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Preacher Curls (Cable EZ Bar)",
+              "sets": 3,
+              "reps": "8-12",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Cable Curls (Rope or Straight Bar, Same Area)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Seated Machine Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Single Arm Curls",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vo2_max_treadmill_6wk",
+      "name": "6-Week VO2 Max Intervals (Treadmill)",
+      "author": "Thomas",
+      "kind": "run",
+      "description": "Hard interval day, once weekly. Speeds 7.5-8.5 mph, walk recovery @ 3.5. If HR stays above 150 in recovery, drop 0.5 mph.",
+      "weeks": [
+        {
+          "weekNum": 1,
+          "name": "Week 1 \u00b7 6\u00d72:00 @ 7.5",
+          "description": "6 rounds \u2014 2:00 run / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 1/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/6 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 2/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/6 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 3/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 3/6 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 4/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 4/6 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 5/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 5/6 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 120,
+              "label": "Run 6/6 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 6/6 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 2,
+          "name": "Week 2 \u00b7 5\u00d73:00 @ 7.5",
+          "description": "5 rounds \u2014 3:00 run / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 1/5 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 2/5 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 3/5 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 3/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 4/5 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 4/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 5/5 @ 7.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 5/5 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 3,
+          "name": "Week 3 \u00b7 5\u00d73:00 @ 8.0",
+          "description": "5 rounds \u2014 3:00 run / 2:30 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 1/5 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 150,
+              "label": "Walk 1/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 2/5 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 150,
+              "label": "Walk 2/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 3/5 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 150,
+              "label": "Walk 3/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 4/5 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 150,
+              "label": "Walk 4/5 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 180,
+              "label": "Run 5/5 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 150,
+              "label": "Walk 5/5 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 4,
+          "name": "Week 4 \u00b7 4\u00d74:00 @ 8.0",
+          "description": "4 rounds \u2014 4:00 run / 3:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 1/4 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 1/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 2/4 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 2/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 3/4 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 3/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 4/4 @ 8.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 4/4 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 5,
+          "name": "Week 5 \u00b7 4\u00d74:00 @ 8.5",
+          "description": "4 rounds \u2014 4:00 run / 3:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 1/4 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 1/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 2/4 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 2/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 3/4 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 3/4 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 240,
+              "label": "Run 4/4 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 4/4 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 6,
+          "name": "Week 6 \u00b7 3\u00d75:00 @ 8.5",
+          "description": "3 rounds \u2014 5:00 run / 3:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 300,
+              "label": "Run 1/3 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 1/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 300,
+              "label": "Run 2/3 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 2/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 300,
+              "label": "Run 3/3 @ 8.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 180,
+              "label": "Walk 3/3 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tempo_treadmill_6wk",
+      "name": "6-Week Tempo Builder (Treadmill)",
+      "author": "Thomas",
+      "kind": "run",
+      "description": "Weekly tempo session, 6.5-7.0 mph, building from 3\u00d78:00 intervals to 30 min continuous. Walk recovery @ 3.5.",
+      "weeks": [
+        {
+          "weekNum": 1,
+          "name": "Week 1 \u00b7 3\u00d78:00 @ 6.5",
+          "description": "3 rounds \u2014 8:00 tempo / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 480,
+              "label": "Run 1/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 480,
+              "label": "Run 2/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 480,
+              "label": "Run 3/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 3/3 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 2,
+          "name": "Week 2 \u00b7 3\u00d710:00 @ 6.5",
+          "description": "3 rounds \u2014 10:00 tempo / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 600,
+              "label": "Run 1/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 600,
+              "label": "Run 2/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/3 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 600,
+              "label": "Run 3/3 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 3/3 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 3,
+          "name": "Week 3 \u00b7 2\u00d715:00 @ 6.5",
+          "description": "2 rounds \u2014 15:00 tempo / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 900,
+              "label": "Run 1/2 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/2 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 900,
+              "label": "Run 2/2 @ 6.5"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/2 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 4,
+          "name": "Week 4 \u00b7 2\u00d715:00 @ 7.0",
+          "description": "2 rounds \u2014 15:00 tempo / 2:00 walk",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 900,
+              "label": "Run 1/2 @ 7.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 1/2 @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 900,
+              "label": "Run 2/2 @ 7.0"
+            },
+            {
+              "type": "walk",
+              "durationSec": 120,
+              "label": "Walk 2/2 @ 3.5"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 5,
+          "name": "Week 5 \u00b7 25:00 continuous @ 7.0",
+          "description": "25 min continuous tempo",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 1500,
+              "label": "Run 1/1 @ 7.0"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        },
+        {
+          "weekNum": 6,
+          "name": "Week 6 \u00b7 30:00 continuous @ 7.0",
+          "description": "30 min continuous tempo",
+          "intervals": [
+            {
+              "type": "warmup",
+              "durationSec": 300,
+              "label": "Warm-up walk @ 3.5"
+            },
+            {
+              "type": "run",
+              "durationSec": 1800,
+              "label": "Run 1/1 @ 7.0"
+            },
+            {
+              "type": "cooldown",
+              "durationSec": 300,
+              "label": "Cool-down walk @ 3.5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
