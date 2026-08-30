@@ -1,3 +1,447 @@
 {
-  "programs": []
+  "programs": [
+    {
+      "id": "arnold_split_6wk",
+      "name": "6-Week Arnold Split + Intensifiers",
+      "author": "Thomas",
+      "kind": "lift",
+      "description": "Same movements all 6 weeks \u2014 the intensifier changes: W1-2 straight sets (3-1-1-0 tempo), W3-4 last set of isolations = 30% drop set, W5-6 rest-pause. Compounds stay heavy straight sets.",
+      "days": [
+        {
+          "name": "Chest + Back",
+          "shortName": "C&B",
+          "focus": "Hypertrophy \u00b7 strength anchors + volume",
+          "exercises": [
+            {
+              "name": "Flat Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min",
+              "tempo": "",
+              "notes": "Strength anchor \u2014 heavy and clean all 6 weeks"
+            },
+            {
+              "name": "Pendlay Row",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min",
+              "tempo": "",
+              "notes": "Strength anchor"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Wide-Grip Lat Pulldown",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Cable Fly (mid) + Straight-Arm Pulldown",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": "10-12 each movement"
+            },
+            {
+              "name": "Superset: Machine Chest Press + Chest-Supported Row",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": "10-12 each movement"
+            },
+            {
+              "name": "Cable Crunch",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Leg Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Shoulders + Arms",
+          "shortName": "S&A",
+          "focus": "Delts + arms \u00b7 intensifiers on isolations W3+",
+          "exercises": [
+            {
+              "name": "Seated Barbell Overhead Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Lateral Raise (Egyptian, leaning)",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": "Per side"
+            },
+            {
+              "name": "Superset: EZ-Bar Curl + JM Press (Smith)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": "8-10 each movement"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Incline DB Curl + Overhead Cable Extension",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Rear Delt Cable Fly",
+              "sets": 3,
+              "reps": "15-20",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Hammer Curl (rope) + Rope Pushdown",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Woodchopper",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": "Per side"
+            }
+          ]
+        },
+        {
+          "name": "Legs",
+          "shortName": "Legs",
+          "focus": "Squat anchor + full lower volume",
+          "exercises": [
+            {
+              "name": "High Bar Squat",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min",
+              "tempo": "",
+              "notes": "Strength anchor"
+            },
+            {
+              "name": "Romanian Deadlift (DB)",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Press",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Walking Lunges (DB)",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": "Per leg"
+            },
+            {
+              "name": "Lying Leg Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Quad Extension",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing Calf Raise",
+              "sets": 4,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Ab Wheel",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Chest + Back (Incline-Heavy)",
+          "shortName": "C&B2",
+          "focus": "Upper-chest emphasis",
+          "exercises": [
+            {
+              "name": "Incline Barbell Bench Press",
+              "sets": 4,
+              "reps": "6-8",
+              "rest": "2-3 min",
+              "tempo": "",
+              "notes": "Upper-chest anchor"
+            },
+            {
+              "name": "Meadows Row (landmine)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": "Per side"
+            },
+            {
+              "name": "Low-to-High Cable Fly",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Narrow-Grip Lat Pulldown",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Incline Machine Press + Seated Cable Row",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Incline Cable Fly + Face Pull",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Decline Sit-Up (weighted)",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Crunch",
+              "sets": 3,
+              "reps": "15",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "name": "Shoulders + Arms (Delt-Heavy)",
+          "shortName": "S&A2",
+          "focus": "Side-delt priority",
+          "exercises": [
+            {
+              "name": "Seated DB Shoulder Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Machine Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Y-Raise",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Bayesian Cable Curl + Incline DB Skull Crusher",
+              "sets": 3,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "DB Lateral Raise 21s",
+              "sets": 3,
+              "reps": "21",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": "7 bottom half / 7 top half / 7 full"
+            },
+            {
+              "name": "Superset: Spider Curl + Single-Arm Pushdown",
+              "sets": 3,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Drag Curl + Weighted Dips",
+              "sets": 3,
+              "reps": "8-10",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Hanging Knee Raise (twist)",
+              "sets": 3,
+              "reps": "12",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": "Per side, alternate"
+            }
+          ]
+        },
+        {
+          "name": "Full Body",
+          "shortName": "Full",
+          "focus": "Frequency day \u2014 moderate loads",
+          "exercises": [
+            {
+              "name": "Hack Squat",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Flat DB Press",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "2 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "T-Bar Row",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Standing OHP (Smith)",
+              "sets": 4,
+              "reps": "8-10",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Leg Curl",
+              "sets": 4,
+              "reps": "10-12",
+              "rest": "1.5 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Lateral Raise",
+              "sets": 4,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Superset: Cable Curl + Rope Pushdown",
+              "sets": 4,
+              "reps": "12-15",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Cable Crunch",
+              "sets": 3,
+              "reps": "15",
+              "rest": "45 sec",
+              "tempo": "",
+              "notes": ""
+            },
+            {
+              "name": "Farmer's Carry",
+              "sets": 3,
+              "reps": "40 sec",
+              "rest": "1 min",
+              "tempo": "",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
